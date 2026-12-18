@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book a smartphone repair at Fixora Mobile Care. Free diagnosis, transparent pricing, 90-day warranty." />
+  <title>Contact &amp; Book a Repair | Fixora Mobile Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Fixora home">
+        <span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 2.3 5 13.2a1 1 0 0 0 .7 1.7H11l-1.7 6.8a1 1 0 0 0 1.8.8L19 11.6a1 1 0 0 0-.7-1.7H13l1.7-6.8a1 1 0 0 0-1.9-.8Z"/></svg></span>
+        <span>Fixora<span class="logo-accent">.</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="why-us.html">Why Us</a>
+        <a href="process.html">Process</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" class="active btn btn-sm btn-primary nav-cta">Book a Repair</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-tag">Contact Us</span>
+        <h1>Let's Get Your Phone <span class="gradient-text">Fixed Today</span></h1>
+        <p>Fill in the form and we'll confirm your appointment within a few hours. Walk-ins are always welcome too.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 50px;">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Visit or <span>Call Us</span></h2>
+          <p>Our team is ready to help. Drop by the store or get in touch — we'll guide you through the repair process.</p>
+          <div class="contact-details">
+            <div class="contact-detail"><span class="contact-detail-icon">📍</span><div><strong>Visit us</strong><p>123 Main Street, City Center, Your City</p></div></div>
+            <div class="contact-detail"><span class="contact-detail-icon">📞</span><div><strong>Call us</strong><p><a href="tel:+15551234567">+1 (555) 123-4567</a></p></div></div>
+            <div class="contact-detail"><span class="contact-detail-icon">✉️</span><div><strong>Email us</strong><p><a href="mailto:hello@fixora.com">hello@fixora.com</a></p></div></div>
+            <div class="contact-detail"><span class="contact-detail-icon">🕒</span><div><strong>Open hours</strong><p>Mon–Sat: 9:00 AM – 8:00 PM · Sun: Closed</p></div></div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="repairForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+              <span class="error-text" id="name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Your phone number" required />
+              <span class="error-text" id="phone-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Device model</label>
+              <input type="text" id="device" name="device" placeholder="e.g. iPhone 13 Pro" required />
+              <span class="error-text" id="device-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="service">Service needed</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>Screen Repair</option>
+                <option>Battery Replacement</option>
+                <option>Water Damage</option>
+                <option>Camera Repair</option>
+                <option>Charging Port</option>
+                <option>Software &amp; Unlocking</option>
+                <option>Other / Not sure</option>
+              </select>
+              <span class="error-text" id="service-error"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us more (optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe the issue..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Request Repair <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          <p class="form-note">We'll contact you shortly to confirm. No obligation, no hidden fees.</p>
+          <div class="form-success" id="formSuccess" role="status">✓ Thanks! Your request is received. We'll call you soon.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24"><path d="M14.7 2.3 5 13.2a1 1 0 0 0 .7 1.7H11l-1.7 6.8a1 1 0 0 0 1.8.8L19 11.6a1 1 0 0 0-.7-1.7H13l1.7-6.8a1 1 0 0 0-1.9-.8Z"/></svg></span><span>Fixora<span class="logo-accent">.</span></span></a>
+        <p>Fast, honest, expert smartphone repair. Your device is in good hands.</p>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4>
+        <a href="index.html">Home</a><a href="services.html">Services</a><a href="why-us.html">Why Us</a><a href="process.html">Process</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col"><h4>Services</h4>
+        <a href="services.html">Screen Repair</a><a href="services.html">Battery Replacement</a><a href="services.html">Water Damage</a><a href="services.html">Camera Repair</a>
+      </div>
+      <div class="footer-col"><h4>Get in Touch</h4>
+        <a href="tel:+15551234567">+1 (555) 123-4567</a><a href="mailto:hello@fixora.com">hello@fixora.com</a><span>123 Main Street, City Center</span><span>Mon–Sat: 9 AM – 8 PM</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Fixora Mobile Care. All rights reserved.</p>
+      <p>Created by <strong>Samradhynee Krishnat Satpute</strong></p>
+    </div>
+  </footer>
+  <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+  <script src="script.js"></script>
+</body>
+</html>
